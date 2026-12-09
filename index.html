@@ -80,18 +80,53 @@
                 <h2 style="display:inline">Research</h2>
                 <span class="section-note">(<sup>*</sup> denotes equal contribution)</span>
                 <p>
-                  I'm interested in robot learning, imitation learning, reinforcement learning, and world models. Earlier, I worked on medical and surgical robotics. 
+                  I'm interested in robot learning, imitation learning, reinforcement learning, and world models. Earlier, I worked on medical and surgical robotics.
                 </p>
+                <div class="pub-filter" role="toolbar" aria-label="Filter research by domain">
+                  <span class="pub-filter-label">Show:</span>
+                  <button type="button" data-filter="all" aria-pressed="true">All</button>
+                  <button type="button" data-filter="robot" aria-pressed="false">Robot Learning</button>
+                  <button type="button" data-filter="wm" aria-pressed="false">World Models</button>
+                  <button type="button" data-filter="llm" aria-pressed="false">LLMs &amp; Agents</button>
+                  <button type="button" data-filter="medical" aria-pressed="false">Medical Robotics</button>
+                  <button type="button" data-filter="vision" aria-pressed="false">Computer Vision</button>
+                </div>
               </td>
             </tr>
           </tbody></table>
-          <table class="stack-on-mobile" style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+          <table id="research-list" class="stack-on-mobile" style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
 
-<tr>
-  <td style="padding:16px;width:37%;vertical-align:middle">
+<tr class="pub-row" data-topics="robot llm">
+  <td style="padding:16px;width:45%;vertical-align:middle">
+    <img class="thumb thumb-lg" src="images/papers/personarobotbench.jpg" alt="PersonaRobotBench overview: persona inference and persona-conditioned execution">
+  </td>
+  <td style="padding:8px;width:55%;vertical-align:middle">
+    <a href="https://arxiv.org/abs/2612.01475">
+      <span class="papertitle">PersonaRobotBench: A Benchmark for User-Preference Inference and Personalized Robot Execution</span>
+    </a>
+    <br>
+    Haodi Hu,
+    Haichao Zhang,
+    Cong Wang,
+    ...,
+    <strong>Chang Shi</strong>,
+    ...,
+    Yuexing Hao
+    <br>
+    <em>arXiv</em>, 2026
+    <br>
+    <a href="https://matraix-ai.github.io/PersonaRobotBench-website/">project page</a>
+    /
+    <a href="https://arxiv.org/abs/2612.01475">paper</a>
+    <p></p>
+  </td>
+</tr>
+
+<tr class="pub-row" data-topics="robot">
+  <td style="padding:16px;width:45%;vertical-align:middle">
     <img class="thumb thumb-lg" src="images/bin_packing.gif" alt="SHORE online bin packing animation">
   </td>
-  <td style="padding:8px;width:63%;vertical-align:middle">
+  <td style="padding:8px;width:55%;vertical-align:middle">
     <a href="https://arxiv.org/pdf/2611.08364">
       <span class="papertitle">SHORE: Stability-Hybrid On-Policy Reinforcement Learning for Online Bin Packing</span>
     </a>
@@ -101,16 +136,16 @@
     <br>
     <em>arXiv, 2026</em>
     <br>
-    <a href="https://arxiv.org/pdf/2611.08364">arXiv</a>
+    <a href="https://arxiv.org/pdf/2611.08364">paper</a>
     <p></p>
   </td>
 </tr>
 
-<tr>
-  <td style="padding:16px;width:37%;vertical-align:middle">
+<tr class="pub-row" data-topics="wm llm">
+  <td style="padding:16px;width:45%;vertical-align:middle">
     <img class="thumb thumb-lg" src="images/papers/hilp.jpg" alt="HiLP architecture">
   </td>
-  <td style="padding:8px;width:63%;vertical-align:middle">
+  <td style="padding:8px;width:55%;vertical-align:middle">
     <a href="https://arxiv.org/abs/2608.05806">
       <span class="papertitle">Hierarchical Latent Prediction for Language Models</span>
     </a>
@@ -123,16 +158,16 @@
     <br>
     <em>arXiv</em>, 2026
     <br>
-    <a href="https://arxiv.org/abs/2608.05806">arXiv</a>
+    <a href="https://arxiv.org/abs/2608.05806">paper</a>
     <p></p>
   </td>
 </tr>
 
-<tr>
-  <td style="padding:16px;width:37%;vertical-align:middle">
+<tr class="pub-row" data-topics="wm">
+  <td style="padding:16px;width:45%;vertical-align:middle">
     <img class="thumb thumb-lg" src="images/papers/flam.jpg" alt="FLAM pipeline">
   </td>
-  <td style="padding:8px;width:63%;vertical-align:middle">
+  <td style="padding:8px;width:55%;vertical-align:middle">
     <a href="https://openreview.net/forum?id=raUHOQnZyv">
       <span class="papertitle">Factored Latent Action World Models</span>
     </a>
@@ -149,18 +184,16 @@
     <br>
     <a href="https://openreview.net/pdf?id=raUHOQnZyv">paper</a>
     /
-    <a href="https://arxiv.org/abs/2602.16229">arXiv</a>
-    /
     <a href="https://openreview.net/pdf?id=BNy6FuNThg">NeurIPS 2025 workshop version</a>
     <p></p>
   </td>
 </tr>
 
-<tr>
-  <td style="padding:16px;width:37%;vertical-align:middle">
+<tr class="pub-row" data-topics="llm">
+  <td style="padding:16px;width:45%;vertical-align:middle">
     <img class="thumb thumb-lg" src="images/papers/agenticvbench_omni.jpg" alt="AgenticVBench-Omni task families">
   </td>
-  <td style="padding:8px;width:63%;vertical-align:middle">
+  <td style="padding:8px;width:55%;vertical-align:middle">
     <span class="papertitle">AgenticVBench-Omni: Evaluating Omnimodal Agents on Economically Valuable Work</span>
     <br>
     Michelle Wang,
@@ -171,17 +204,15 @@
     <strong>Chang Shi</strong>,
     ...,
     Xinyu Hu
-    <br>
-    <em>Under review at ICLR</em>, 2027
     <p></p>
   </td>
 </tr>
 
-<tr>
-  <td style="padding:16px;width:37%;vertical-align:middle">
+<tr class="pub-row" data-topics="llm">
+  <td style="padding:16px;width:45%;vertical-align:middle">
     <img class="thumb thumb-lg" src="images/papers/skillsbench.jpg" alt="SkillsBench pipeline overview">
   </td>
-  <td style="padding:8px;width:63%;vertical-align:middle">
+  <td style="padding:8px;width:55%;vertical-align:middle">
     <a href="https://arxiv.org/abs/2602.12670">
       <span class="papertitle">SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks</span>
     </a>
@@ -196,16 +227,16 @@
     <br>
     <em>NeurIPS</em>, 2026
     <br>
-    <a href="https://arxiv.org/abs/2602.12670">arXiv</a>
+    <a href="https://arxiv.org/abs/2602.12670">paper</a>
     <p></p>
   </td>
 </tr>
 
-<tr>
-  <td style="padding:16px;width:37%;vertical-align:middle">
+<tr class="pub-row" data-topics="robot">
+  <td style="padding:16px;width:45%;vertical-align:middle">
     <img class="thumb thumb-lg" src="images/papers/fastdp.jpg" alt="FastDP network architecture">
   </td>
-  <td style="padding:8px;width:63%;vertical-align:middle">
+  <td style="padding:8px;width:55%;vertical-align:middle">
     <a href="https://openreview.net/pdf?id=844o68yBS4">
       <span class="papertitle">FastDP: Deployable Diffusion Policy for Fast Inference Speed</span>
     </a>
@@ -220,11 +251,11 @@
   </td>
 </tr>
 
-<tr>
-  <td style="padding:16px;width:37%;vertical-align:middle">
+<tr class="pub-row" data-topics="robot">
+  <td style="padding:16px;width:45%;vertical-align:middle">
     <img class="thumb thumb-lg" src="images/papers/ncii.jpg" alt="Null counterfactual interaction illustration">
   </td>
-  <td style="padding:8px;width:63%;vertical-align:middle">
+  <td style="padding:8px;width:55%;vertical-align:middle">
     <a href="https://arxiv.org/abs/2505.03172">
       <span class="papertitle">Null Counterfactual Factor Interactions for Goal-Conditioned Reinforcement Learning</span>
     </a>
@@ -238,16 +269,16 @@
     <br>
     <em>ICLR</em>, 2025
     <br>
-    <a href="https://arxiv.org/abs/2505.03172">arXiv</a>
+    <a href="https://arxiv.org/abs/2505.03172">paper</a>
     <p></p>
   </td>
 </tr>
 
-<tr>
-  <td style="padding:16px;width:37%;vertical-align:middle">
+<tr class="pub-row" data-topics="robot">
+  <td style="padding:16px;width:45%;vertical-align:middle">
     <img class="thumb thumb-lg" src="images/papers/airhockey.jpg" alt="Robot Air Hockey">
   </td>
-  <td style="padding:8px;width:63%;vertical-align:middle">
+  <td style="padding:8px;width:55%;vertical-align:middle">
     <a href="https://rlairhockey.github.io/">
       <span class="papertitle">Robot Air Hockey: A Manipulation Testbed for Robot Learning with Reinforcement Learning</span>
     </a>
@@ -273,16 +304,16 @@
     <br>
     <a href="https://rlairhockey.github.io/">project page</a>
     /
-    <a href="https://arxiv.org/abs/2405.03113">arXiv</a>
+    <a href="https://arxiv.org/abs/2405.03113">paper</a>
     <p></p>
   </td>
 </tr>
 
-<tr>
-  <td style="padding:16px;width:37%;vertical-align:middle">
+<tr class="pub-row" data-topics="medical">
+  <td style="padding:16px;width:45%;vertical-align:middle">
     <img class="thumb thumb-lg" src="images/papers/haptic_guidance.jpg" alt="Suturing times grouped by haptic feedback type">
   </td>
-  <td style="padding:8px;width:63%;vertical-align:middle">
+  <td style="padding:8px;width:55%;vertical-align:middle">
     <a href="https://ieeexplore.ieee.org/document/10309357">
       <span class="papertitle">Haptic Guidance Using a Transformer-Based Surgeon-Side Trajectory Prediction Algorithm for Robot-Assisted Surgical Training</span>
     </a>
@@ -299,11 +330,11 @@
   </td>
 </tr>
 
-<tr>
-  <td style="padding:16px;width:37%;vertical-align:middle">
+<tr class="pub-row" data-topics="medical">
+  <td style="padding:16px;width:45%;vertical-align:middle">
     <img class="thumb thumb-lg" src="images/papers/surgical_transformer.jpg" alt="Surgical gesture prediction example">
   </td>
-  <td style="padding:8px;width:63%;vertical-align:middle">
+  <td style="padding:8px;width:55%;vertical-align:middle">
     <a href="https://arxiv.org/abs/2212.01683">
       <span class="papertitle">Recognition and Prediction of Surgical Gestures and Trajectories Using Transformer Models in Robot-Assisted Surgery</span>
     </a>
@@ -314,16 +345,16 @@
     <br>
     <em>IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)</em>, 2022
     <br>
-    <a href="https://arxiv.org/abs/2212.01683">arXiv</a>
+    <a href="https://arxiv.org/abs/2212.01683">paper</a>
     <p></p>
   </td>
 </tr>
 
-<tr>
-  <td style="padding:16px;width:37%;vertical-align:middle">
+<tr class="pub-row" data-topics="medical vision">
+  <td style="padding:16px;width:45%;vertical-align:middle">
     <img class="thumb thumb-lg" src="images/good.jpg" alt="Tissue deformation marker matching">
   </td>
-  <td style="padding:8px;width:63%;vertical-align:middle">
+  <td style="padding:8px;width:55%;vertical-align:middle">
     <span class="papertitle">Non-rigid Cutaneous Tissue Deformation Estimation with Iterative RANSAC and TPS from Digital Images over Semi-ambiguous Artificial Markings</span>
     <br>
     <strong>Chang Shi</strong>,
@@ -334,17 +365,14 @@
     <br>
     <em>Computer Assisted Radiology and Surgery (CARS)</em>, 2021
     <p></p>
-    <p>
-    Iterative bidirectional blob matching and thin-plate-spline warping over artificial dye markers to model how tissue deforms between fresh specimens and frozen sections.
-    </p>
   </td>
 </tr>
 
-<tr>
-  <td style="padding:16px;width:37%;vertical-align:middle">
+<tr class="pub-row" data-topics="vision">
+  <td style="padding:16px;width:45%;vertical-align:middle">
     <img class="thumb thumb-lg" src="images/papers/uncertainty_quantification.jpg" alt="Human-in-the-loop flowchart">
   </td>
-  <td style="padding:8px;width:63%;vertical-align:middle">
+  <td style="padding:8px;width:55%;vertical-align:middle">
     <a href="https://ww3.math.ucla.edu/camreport/cam19-05.pdf">
       <span class="papertitle">Uncertainty Quantification for Semi-supervised Multi-class Classification in Image Processing and Ego-motion Analysis of Body-worn Videos</span>
     </a>
@@ -431,5 +459,29 @@
         </td>
       </tr>
     </tbody></table>
+    <script>
+      // Research domain filter: each paper row lists its domains in data-topics.
+      (function () {
+        var buttons = Array.prototype.slice.call(document.querySelectorAll(".pub-filter button"));
+        var rows = Array.prototype.slice.call(document.querySelectorAll("#research-list tr.pub-row"));
+        if (!buttons.length || !rows.length) {
+          return;
+        }
+        function apply(filter) {
+          rows.forEach(function (row) {
+            var topics = (row.getAttribute("data-topics") || "").split(/\s+/);
+            row.style.display = filter === "all" || topics.indexOf(filter) !== -1 ? "" : "none";
+          });
+          buttons.forEach(function (b) {
+            b.setAttribute("aria-pressed", b.getAttribute("data-filter") === filter ? "true" : "false");
+          });
+        }
+        buttons.forEach(function (b) {
+          b.addEventListener("click", function () {
+            apply(b.getAttribute("data-filter"));
+          });
+        });
+      })();
+    </script>
   </body>
 </html>

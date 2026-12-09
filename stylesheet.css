@@ -279,7 +279,54 @@ span.highlight {
   color: #333;
 }
 
-/* Larger paper thumbnails on the About page */
+/* Larger paper thumbnails on the About page: every cover gets the same
+   16:10 frame; the figure is scaled to fit inside it without cropping. */
 .thumb-lg {
-  width: 264px;
+  width: 396px;
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  box-sizing: border-box;
+  padding: 8px;
+  background: #f6f7f9;
+  border-radius: 8px;
+  display: block;
+}
+
+/* Research domain filter chips */
+.pub-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  align-items: center;
+  margin: 4px 0 0;
+}
+
+.pub-filter .pub-filter-label {
+  font-size: 13px;
+  color: #666;
+  margin-right: 2px;
+}
+
+.pub-filter button {
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 13px;
+  line-height: 1.2;
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid #dcdcdc;
+  background: rgba(0, 0, 0, 0.04);
+  color: #333;
+  cursor: pointer;
+}
+
+.pub-filter button:hover,
+.pub-filter button:focus-visible {
+  border-color: #1772d0;
+  color: #1772d0;
+}
+
+.pub-filter button[aria-pressed="true"] {
+  background: #1772d0;
+  border-color: #1772d0;
+  color: #fff;
 }
